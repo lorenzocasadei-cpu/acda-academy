@@ -17,6 +17,10 @@ Il sito non costituisce pubblicità di dispositivi medici e non sostituisce il p
 Le pagine principali sono disponibili anche in inglese, francese, tedesco e spagnolo (suffissi -en, -fr, -de, -es, es. /paziente-en.html).
 
 ## Articoli del blog
+- /nefropatia-da-mezzo-di-contrasto-rischio-protezione-rene.html — Nefropatia da mezzo di contrasto: fattori di rischio, algoritmo di stratificazione e protezione renale
+- /angiografia-con-co2-rischio-renale-checklist-paziente-fragile.html — Angiografia con CO₂ nel paziente a rischio renale: esami, livelli di rischio e checklist
+- /monitoraggio-renale-dopo-angiografia-piano-dimissione.html — Monitoraggio renale dopo angiografia: controlli, segnali e piano di dimissione
+- /angiografia-co2-piano-di-contrasto-zero-low.html — Capire il piano di contrasto (Zero-Contrast e Low-Contrast) prima dell'esame
 - /angiografia-con-co2-protezione-renale-qualita-immagine.html — Protezione renale, qualità d'immagine e scelta tra Zero e Low-Contrast (per lo specialista)
 - /sicurezza-mezzo-di-contrasto-esami-vasi-vigilanza.html — Sicurezza del mezzo di contrasto negli esami dei vasi: prima, dopo e vigilanza
 - /sicurezza-e-criteri-per-scegliere-iniettore-automatico.html — Imaging, sicurezza e criteri per scegliere l'iniettore automatico
@@ -56,4 +60,4 @@ scrivi@angiodroid.com — per informazioni sul sito e sulle strutture che eseguo
 Italiano (pagine principali anche in EN, FR, DE, ES)
 
 ## Aggiornamento
-2026-10-16
+2026-12-01
