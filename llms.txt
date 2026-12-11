@@ -17,6 +17,7 @@ Il sito non costituisce pubblicità di dispositivi medici e non sostituisce il p
 Le pagine principali sono disponibili anche in inglese, francese, tedesco e spagnolo (suffissi -en, -fr, -de, -es, es. /paziente-en.html).
 
 ## Articoli del blog
+- /danno-renale-dopo-contrasto-cosa-fare-prima-del-prossimo-esame.html — Danno renale dopo un esame con contrasto: cosa fare prima del prossimo esame, stanchezza dopo la TAC, tempi tra due esami, metformina e dialisi
 - /creatinina-alta-esami-vasi-ecodoppler-angio-rm-angio-tc-co2.html — Creatinina alta ed esami ai vasi: ecodoppler, angio-RM con o senza contrasto, angio-TC e angiografia con CO₂ a confronto
 - /nefropatia-da-mezzo-di-contrasto-rischio-protezione-rene.html — Nefropatia da mezzo di contrasto: fattori di rischio, algoritmo di stratificazione e protezione renale
 - /angiografia-con-co2-rischio-renale-checklist-paziente-fragile.html — Angiografia con CO₂ nel paziente a rischio renale: esami, livelli di rischio e checklist
@@ -62,4 +63,4 @@ scrivi@angiodroid.com — per informazioni sul sito e sulle strutture che eseguo
 Italiano (pagine principali anche in EN, FR, DE, ES)
 
 ## Aggiornamento
-2026-12-15
+2026-12-30
